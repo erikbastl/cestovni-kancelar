@@ -1,5 +1,9 @@
+html {
+    scroll-behavior: smooth;
+}
+
 .menu {
-    margin-top: 1px;
+    margin-top: 20px;
     padding: 10px;
     justify-content: center;
     display: flex;
@@ -18,11 +22,13 @@
     font-family: sans-serif;
     color: white;
 }
-.sekce p {
-  text-decoration: underline 0.15em rgba(255, 255, 255, 0);
+.sekce a {
+  text-decoration: underline 0.15em rgba(2, 2, 2, 0);
   transition: text-decoration-color 300ms;
+  color: white;
+  margin-top: 10px;
 }
-.sekce p:hover {
+.sekce a:hover {
     text-decoration-color: rgb(255, 255, 255);
 }
 .hero {
@@ -69,7 +75,7 @@ h1 {
     display: flex;
     flex-direction: column;
     width: 300px;
-    height: 450px;
+    height: 350px;
     background-color: rgb(255, 255, 255);
     border-radius: 20px;
     text-align: left;
@@ -87,7 +93,7 @@ h1 {
 }
 
 .contact-frame img:hover{
-    transform: scale(1.05);
+    transform: scale(1.02);
 }
 
 .contact-frame h2{
@@ -111,5 +117,13 @@ h1 {
 p {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     justify-content: center;
-    display: flex;
+    display: block;
+    font-size: 23px;
+    margin-left: 20px;
+}
+footer {
+    padding: 15px;
+    background-color: rgb(60, 96, 213);
+    font-size: 15Px;
+    color: white;
 }
